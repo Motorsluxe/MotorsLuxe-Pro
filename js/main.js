@@ -52,9 +52,15 @@
   // category: exterior | interior | paint. Each item is a video in assets/videos/
   // (name.mp4 + name.jpg poster).
   const GALLERY = [
+    { label: "Audi RS", cat: "exterior", vid: "audi-rs-front" },
+    { label: "Mercedes E-Class cockpit", cat: "interior", vid: "mercedes-e-cockpit" },
     { label: "Ferrari 488", cat: "exterior", vid: "ferrari-front" },
+    { label: "Audi RS interior", cat: "interior", vid: "audi-rs-interior" },
+    { label: "Mercedes E-Class", cat: "exterior", vid: "mercedes-e-front" },
     { label: "Machine polish", cat: "paint", vid: "polish" },
+    { label: "Mercedes E-Class interior", cat: "interior", vid: "mercedes-e-interior" },
     { label: "Porsche Cayenne cockpit", cat: "interior", vid: "porsche-cockpit" },
+    { label: "Mercedes E-Class door sill", cat: "interior", vid: "mercedes-e-door-sill" },
     { label: "Chevy Silverado", cat: "exterior", vid: "chevy-front" },
     { label: "GMC hood gloss", cat: "paint", vid: "gmc-hood-gloss" },
     { label: "Ferrari 488 interior", cat: "interior", vid: "ferrari-interior" },
