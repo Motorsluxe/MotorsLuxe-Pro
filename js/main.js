@@ -52,6 +52,14 @@
   // category: exterior | interior | paint. Each item is a video in assets/videos/
   // (name.mp4 + name.jpg poster).
   const GALLERY = [
+    { label: "Porsche 911 GT3", cat: "exterior", vid: "porsche-gt3-front" },
+    { label: "Range Rover cockpit", cat: "interior", vid: "range-rover-cockpit" },
+    { label: "BMW M5", cat: "exterior", vid: "bmw-m5-front" },
+    { label: "BMW M5 cockpit", cat: "interior", vid: "bmw-m5-cockpit" },
+    { label: "Porsche 911 GT3 foam wash", cat: "exterior", vid: "porsche-gt3-foam" },
+    { label: "Range Rover interior", cat: "interior", vid: "range-rover-interior" },
+    { label: "BMW M5 interior", cat: "interior", vid: "bmw-m5-interior" },
+    { label: "Range Rover cargo", cat: "interior", vid: "range-rover-cargo" },
     { label: "Audi RS", cat: "exterior", vid: "audi-rs-front" },
     { label: "Mercedes E-Class cockpit", cat: "interior", vid: "mercedes-e-cockpit" },
     { label: "Ferrari 488", cat: "exterior", vid: "ferrari-front" },
